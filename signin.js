@@ -1,1 +1,4 @@
-This is a signin feature
+function signin(){
+
+  return "Sign in was success";
+}
